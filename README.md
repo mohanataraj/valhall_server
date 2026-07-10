@@ -273,6 +273,18 @@ bash deploy_valhalla.sh north-america-260710 2026-07-10
 
 ---
 
+## Environment Configuration
+
+Before running any scripts, copy the example environment file.
+
+```bash
+cp .env.example .env
+```
+
+Update `.env` with your credentials before building or deploying.
+
+---
+
 # GTFS (Future)
 
 Transit is intentionally separated from road routing.
